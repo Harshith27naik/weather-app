@@ -1,5 +1,19 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
+## Weather app setup
+
+1. Create an API key in your OpenWeatherMap account.
+2. In the project root, open `.env.local` and add this line (keep any existing entries):
+
+   ```env
+   OPENWEATHER_API_KEY=your_openweathermap_api_key
+   ```
+
+3. Restart the dev server with `npm run dev`, then open `http://localhost:3000`.
+
+The key is read only by `src/app/api/weather/route.js`; do not prefix it with
+`NEXT_PUBLIC_` or put it in client-side code.
+
 ## Getting Started
 
 First, run the development server:
