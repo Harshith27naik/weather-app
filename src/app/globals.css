@@ -1,26 +1,147 @@
-@import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  font-family: Arial, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.weatherCard {
+  width: 100%;
+  max-width: 520px;
+  padding: 35px;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+  text-align: center;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+.heading {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #d1d5db;
+  margin-bottom: 25px;
+}
+
+.searchForm {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.searchButton {
+  padding: 14px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #38bdf8;
+  color: #082f49;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.searchButton:hover {
+  background: #7dd3fc;
+}
+
+.weatherInfo h2 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.country {
+  color: #d1d5db;
+}
+
+.temperature {
+  font-size: 65px;
+  margin: 0;
+}
+
+.condition {
+  font-size: 19px;
+  margin: 5px 0;
+}
+
+.updated {
+  color: #d1d5db;
+  font-size: 12px;
+  margin: 12px 0 25px;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.detailBox {
+  padding: 18px 10px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.detailBox span {
+  font-size: 25px;
+}
+
+.detailBox p {
+  color: #d1d5db;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.detailBox h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.message {
+  margin: 25px;
+}
+
+.error {
+  color: #fca5a5;
+  margin: 20px 0;
+}
+
+.footer {
+  margin-top: 30px;
+  font-size: 12px;
+  color: #d1d5db;
+}
+
+@media (max-width: 480px) {
+  .weatherCard {
+    padding: 22px;
   }
-}
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  .heading {
+    font-size: 26px;
+  }
+
+  .temperature {
+    font-size: 55px;
+  }
+
+  .searchForm {
+    flex-direction: column;
+  }
 }
